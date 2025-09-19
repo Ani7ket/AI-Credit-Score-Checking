@@ -1,0 +1,99 @@
+date,description,amount,type
+01-07-2025,Salary Credit - Tech Solutions Pvt Ltd,45000,CREDIT
+02-07-2025,UPI/Swiggy/Food Delivery,350,DEBIT
+02-07-2025,UPI/Ola Cabs/Morning Ride,180,DEBIT
+03-07-2025,UPI/Local Kirana Store/Groceries,550,DEBIT
+04-07-2025,UPI/Amazon IN/Online Shopping,2100,DEBIT
+05-07-2025,Rent Payment July - NEFT,15000,DEBIT
+05-07-2025,UPI/Starbucks/Coffee,450,DEBIT
+06-07-2025,UPI/Zomato/Dinner,580,DEBIT
+07-07-2025,Airtel Bill Payment,599,DEBIT
+08-07-2025,UPI/Friend Transfer/Rohan,500,CREDIT
+09-07-2025,UPI/Local Vegetable Vendor/Veggies,150,DEBIT
+10-07-2025,MSEB Electricity Bill,850,DEBIT
+11-07-2025,UPI/BookMyShow/Movie Tickets,750,DEBIT
+12-07-2025,UPI/Petrol Pump/Fuel,1500,DEBIT
+13-07-2025,UPI/Pharmacy/Medicine,320,DEBIT
+14-07-2025,UPI/Cafe Goodluck/Brunch,600,DEBIT
+15-07-2025,ATM Withdrawal - HDFC Bank,50000,CREDIT
+16-07-2025,UPI/Swiggy Instamart/Groceries,480,DEBIT
+17-07-2025,UPI/Myntra/Shopping,3200,DEBIT
+18-07-2025,UPI/Uber Auto/Ride,120,DEBIT
+19-07-2025,UPI/Cashback Received/Paytm,50,CREDIT
+20-07-2025,UPI/Friend/Lunch Split,300,DEBIT
+21-07-2025,JioFiber Internet Bill,750,DEBIT
+22-07-2025,UPI/Local Tea Stall/Chai,30,DEBIT
+23-07-2025,UPI/Amazon Prime/Subscription,299,DEBIT
+24-07-2025,UPI/Zomato Gold/Subscription,999,DEBIT
+25-07-2025,UPI/Gym Membership/Fitness First,2500,DEBIT
+26-07-2025,UPI/Weekend Outing/Lonavala,3000,DEBIT
+27-07-2025,UPI/Restaurant/Dinner,1200,DEBIT
+28-07-2025,UPI/BigBasket/Groceries,1800,DEBIT
+29-07-2025,UPI/Ola/Cab Ride,220,DEBIT
+30-07-2025,UPI/Bookstore/Books,800,DEBIT
+31-07-2025,UPI/Spotify/Subscription,129,DEBIT
+01-08-2025,Salary Credit - Tech Solutions Pvt Ltd,45000,CREDIT
+02-08-2025,UPI/Swiggy/Food Delivery,420,DEBIT
+02-08-2025,UPI/Uber/Morning Ride,190,DEBIT
+03-08-2025,UPI/Local Kirana Store/Groceries,600,DEBIT
+04-08-2025,UPI/Flipkart/Electronics,4500,DEBIT
+05-08-2025,Rent Payment August - NEFT,15000,DEBIT
+05-08-2025,UPI/Blue Tokai Coffee/Coffee,500,DEBIT
+06-08-2025,UPI/Zomato/Dinner,620,DEBIT
+07-08-2025,Airtel Bill Payment,599,DEBIT
+08-08-2025,UPI/Friend Transfer/Priya,1000,CREDIT
+09-08-2025,UPI/Local Vegetable Vendor/Veggies,180,DEBIT
+10-08-2025,MSEB Electricity Bill,900,DEBIT
+11-08-2025,UPI/PVR Cinemas/Movie Tickets,800,DEBIT
+12-08-2025,UPI/Petrol Pump/Fuel,1200,DEBIT
+13-08-2025,UPI/Pharmacy/Medicine,250,DEBIT
+14-08-2025,UPI/German Bakery/Breakfast,700,DEBIT
+15-08-2025,ATM Withdrawal - Axis Bank,3000,DEBIT
+16-08-2025,UPI/Swiggy Instamart/Groceries,550,DEBIT
+17-08-2025,UPI/Ajio/Shopping,2800,DEBIT
+18-08-2025,UPI/Uber Auto/Ride,130,DEBIT
+19-08-2025,UPI/Cashback Received/GPay,75,CREDIT
+20-08-2025,UPI/Friend/Dinner Split,400,DEBIT
+21-08-2025,JioFiber Internet Bill,750,DEBIT
+22-08-2025,UPI/Local Tea Stall/Chai,30,DEBIT
+23-08-2025,UPI/Netflix/Subscription,199,DEBIT
+24-08-2025,UPI/Swiggy Dineout/Restaurant,1500,DEBIT
+25-08-2025,Investment - SIP Mutual Fund,5000,DEBIT
+26-08-2025,UPI/Weekend Trip/Mahabaleshwar,4000,DEBIT
+27-08-2025,UPI/Restaurant/Family Dinner,1800,DEBIT
+28-08-2025,UPI/DMart/Groceries,2200,DEBIT
+29-08-2025,UPI/Ola/Cab Ride,250,DEBIT
+30-08-2025,UPI/Crossword/Books,900,DEBIT
+31-08-2025,Interest Credit,150,CREDIT
+01-09-2025,Salary Credit - Tech Solutions Pvt Ltd,47000,CREDIT
+02-09-2025,UPI/Zomato/Food Delivery,380,DEBIT
+02-09-2025,UPI/Ola Cabs/Morning Ride,200,DEBIT
+03-09-2025,UPI/Local Kirana Store/Groceries,700,DEBIT
+04-09-2025,UPI/Amazon IN/Household Items,1800,DEBIT
+05-09-2025,Rent Payment September - NEFT,15000,DEBIT
+05-09-2025,UPI/Third Wave Coffee/Coffee,550,DEBIT
+06-09-2025,UPI/Swiggy/Dinner,650,DEBIT
+07-09-2025,Airtel Bill Payment,599,DEBIT
+08-09-2025,UPI/Friend Transfer/Amit,200,CREDIT
+09-09-2025,UPI/Local Vegetable Vendor/Veggies,200,DEBIT
+10-09-2025,MSEB Electricity Bill,800,DEBIT
+11-09-2025,UPI/INOX/Movie Tickets,780,DEBIT
+12-09-2025,UPI/Petrol Pump/Fuel,1800,DEBIT
+13-09-2025,UPI/Pharmacy/Medicine,400,DEBIT
+14-09-2025,UPI/Vaishali Restaurant/Lunch,800,DEBIT
+15-09-2025,ATM Withdrawal - Kotak Bank,4000,DEBIT
+16-09-2025,UPI/Blinkit/Groceries,600,DEBIT
+17-09-2025,UPI/H&M/Shopping,3500,DEBIT
+18-09-2025,UPI/Uber Auto/Ride,150,DEBIT
+19-09-2025,UPI/Cashback Received/PhonePe,100,CREDIT
+20-09-2025,UPI/Friend/Gift,500,DEBIT
+21-09-2025,JioFiber Internet Bill,750,DEBIT
+22-09-2025,UPI/Local Tea Stall/Chai,30,DEBIT
+23-09-2025,UPI/Hotstar/Subscription,499,DEBIT
+24-09-2025,UPI/Publiq/Night Out,2000,DEBIT
+25-09-2025,Investment - SIP Mutual Fund,5000,DEBIT
+26-09-2025,UPI/Local Train Ticket/Mumbai,300,DEBIT
+27-09-2025,UPI/Restaurant in Mumbai/Dinner,1500,DEBIT
+28-09-2025,UPI/Reliance Fresh/Groceries,2500,DEBIT
+29-09-2025,UPI/Ola/Cab Ride,280,DEBIT
+30-09-2025,UPI/Amazon/Books,1100,DEBIT

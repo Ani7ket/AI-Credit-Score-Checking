@@ -1,0 +1,131 @@
+Date,Description,Debit,Credit,Balance
+01/08/2025,Opening Balance,,,45000
+01/08/2025,Salary Credit - XYZ Technologies,,75000,120000
+02/08/2025,ATM Withdrawal - HDFC Bank,5000,,115000
+02/08/2025,UPI Payment - Swiggy Food Delivery,450,,114550
+03/08/2025,Mobile Recharge - Airtel,299,,114251
+03/08/2025,Electricity Bill Payment - BESCOM,1850,,112401
+04/08/2025,Online Shopping - Amazon India,3200,,109201
+04/08/2025,UPI Payment - Local Grocery Store,850,,108351
+05/08/2025,Fuel Payment - Indian Oil Petrol Pump,3500,,104851
+05/08/2025,Movie Tickets - BookMyShow,800,,104051
+06/08/2025,Restaurant Payment - Zomato,1200,,102851
+07/08/2025,Medical Expenses - Apollo Pharmacy,750,,102101
+08/08/2025,Internet Bill - Jio Fiber,899,,101202
+08/08/2025,UPI Payment - Vegetable Vendor,300,,100902
+09/08/2025,ATM Withdrawal - SBI Bank,8000,,92902
+10/08/2025,Insurance Premium - LIC,5000,,87902
+10/08/2025,Mutual Fund SIP - ICICI Prudential,10000,,77902
+11/08/2025,UPI Payment - Uber Ride,350,,77552
+12/08/2025,Online Shopping - Flipkart,2800,,74752
+12/08/2025,Coffee Shop - Cafe Coffee Day,450,,74302
+13/08/2025,Rent Payment - Property Owner,25000,,49302
+14/08/2025,Grocery Shopping - BigBasket,2100,,47202
+15/08/2025,Independence Day Bonus,,5000,52202
+15/08/2025,UPI Payment - Street Food Vendor,200,,52002
+16/08/2025,Gym Membership - Fitness First,2500,,49502
+17/08/2025,Online Course - Coursera,1999,,47503
+18/08/2025,UPI Payment - Auto Rickshaw,80,,47423
+18/08/2025,Mobile Bill - Vodafone,799,,46624
+19/08/2025,Dividend Credit - Reliance,,1200,47824
+20/08/2025,Shopping Mall - Phoenix Mall,4500,,43324
+21/08/2025,UPI Payment - Dominos Pizza,650,,42674
+22/08/2025,Book Purchase - Amazon Kindle,899,,41775
+23/08/2025,Medical Checkup - Diagnostic Center,3500,,38275
+24/08/2025,Freelance Payment Credit,,15000,53275
+25/08/2025,Water Bill Payment - BWSSB,450,,52825
+25/08/2025,UPI Payment - Panipuri Vendor,100,,52725
+26/08/2025,Online Shopping - Myntra Fashion,2800,,49925
+27/08/2025,Cable TV Bill - Tata Play,350,,49575
+28/08/2025,Petrol - Bharat Petroleum,3200,,46375
+29/08/2025,Restaurant - McDonald's,750,,45625
+30/08/2025,ATM Withdrawal - Bank of Baroda,10000,,35625
+31/08/2025,Savings Transfer - Fixed Deposit,20000,,15625
+01/09/2025,Monthly Salary Credit - XYZ Technologies,,75000,90625
+01/09/2025,Performance Bonus,,8000,98625
+02/09/2025,Credit Card Bill Payment,18500,,80125
+03/09/2025,UPI Payment - Local Tailor,1200,,78925
+03/09/2025,Stationary Purchase - Crossword,450,,78475
+04/09/2025,Medicine Purchase - MedPlus,680,,77795
+05/09/2025,UPI Payment - Milk Delivery,600,,77195
+05/09/2025,Online Gaming - Steam Wallet,1500,,75695
+06/09/2025,Electricity Bill - BESCOM,1920,,73775
+07/09/2025,Shopping - Reliance Trends,3200,,70575
+08/09/2025,UPI Payment - Barber Shop,300,,70275
+08/09/2025,Food Delivery - Zomato,890,,69385
+09/09/2025,Investment - Mutual Fund,12000,,57385
+10/09/2025,ATM Withdrawal - ICICI Bank,6000,,51385
+10/09/2025,Mobile Recharge - Jio,399,,50986
+11/09/2025,Online Shopping - Nykaa Beauty,1800,,49186
+12/09/2025,UPI Payment - Office Canteen,250,,48936
+01/08/2025,Bank Charges,150,,119850
+03/08/2025,Interest Credit - Savings Account,,25,114276
+05/08/2025,UPI Payment - Newspaper Vendor,120,,104731
+07/08/2025,Online Shopping - Decathlon Sports,4500,,97551
+09/08/2025,Temple Donation,500,,100402
+11/08/2025,UPI Payment - Flower Vendor,150,,77402
+13/08/2025,Laundry Service,200,,49102
+15/08/2025,Ice Cream Parlor,300,,51902
+17/08/2025,UPI Payment - Bus Ticket,45,,47458
+19/08/2025,Online Shopping - Lenskart,2500,,45324
+21/08/2025,Birthday Gift Shopping,1800,,40874
+23/08/2025,UPI Payment - Juice Center,180,,37895
+25/08/2025,Car Service - Maruti Service Center,8500,,44325
+27/08/2025,Movie Snacks - PVR Cinemas,650,,48925
+29/08/2025,UPI Payment - Parking Fee,50,,45575
+31/08/2025,Interest Credit - Fixed Deposit,,180,15805
+02/09/2025,Shopping - Lifestyle Store,2200,,77925
+04/09/2025,UPI Payment - Tea Stall,30,,78445
+06/09/2025,Online Subscription - Netflix,499,,72776
+08/09/2025,Charitable Donation,1000,,69275
+10/09/2025,UPI Payment - Fruit Vendor,250,,50736
+12/09/2025,Shopping - Shoppers Stop,3500,,45436
+04/08/2025,UPI Payment - Courier Service,80,,109121
+06/08/2025,Online Food Order - Swiggy,780,,102071
+08/08/2025,UPI Payment - Dry Cleaning,350,,100552
+10/08/2025,Shopping - Central Mall,2800,,85102
+12/08/2025,UPI Payment - Rickshaw Fare,120,,74182
+14/08/2025,Online Purchase - Flipkart Electronics,15000,,32202
+16/08/2025,UPI Payment - Chemist,420,,49082
+18/08/2025,Restaurant - Pizza Hut,1200,,45424
+20/08/2025,UPI Payment - Stationery Shop,180,,43144
+22/08/2025,Online Shopping - Amazon Fashion,1600,,40175
+24/08/2025,UPI Payment - Vegetable Market,450,,52825
+26/08/2025,Salon Services,800,,49125
+28/08/2025,UPI Payment - Cold Drink,50,,46325
+30/08/2025,Shopping - Brand Factory,2200,,33425
+01/09/2025,UPI Payment - Office Lunch,180,,98445
+03/09/2025,Online Shopping - Ajio Fashion,2100,,76825
+05/09/2025,UPI Payment - Auto Fare,90,,77105
+07/09/2025,Restaurant - KFC,650,,73125
+09/09/2025,UPI Payment - Mobile Cover,250,,56135
+11/09/2025,Shopping - Max Fashion,1500,,47686
+06/08/2025,Fixed Deposit Maturity,,50000,154051
+15/08/2025,Raksha Bandhan Shopping,2500,,49902
+20/08/2025,Festival Bonus Credit,,3000,46144
+25/08/2025,Ganesh Chaturthi Expenses,1800,,51025
+30/08/2025,Month End Investment,15000,,20625
+05/09/2025,Teacher's Day Gift,500,,76595
+10/09/2025,Office Team Outing,2200,,49186
+12/09/2025,Weekend Entertainment,1200,,47736
+03/08/2025,UPI Cashback Credit,,50,114326
+08/08/2025,Loyalty Points Redemption,,200,100752
+13/08/2025,Referral Bonus Credit,,1000,50302
+18/08/2025,Survey Reward Credit,,100,46724
+23/08/2025,App Reward Credit,,150,38425
+28/08/2025,Cashback from Credit Card,,300,46675
+02/09/2025,UPI Reward Credit,,75,78000
+07/09/2025,Shopping Cashback Credit,,120,73895
+12/09/2025,Online Purchase Returns,,800,49536
+04/08/2025,Weekend Movie,1200,,107921
+11/08/2025,Friend's Birthday Party,3000,,74552
+18/08/2025,Date Night Expenses,2500,,44224
+25/08/2025,Family Outing,4500,,48325
+01/09/2025,Weekend Shopping,1800,,96825
+08/09/2025,Sunday Brunch,1500,,67775
+07/08/2025,Home Maintenance,2200,,95351
+14/08/2025,Plumber Service,800,,46402
+21/08/2025,Electrician Charges,1200,,39674
+28/08/2025,House Cleaning Service,500,,46175
+04/09/2025,Carpenter Work,1500,,76945
+11/09/2025,Painting Work,3500,,46186
